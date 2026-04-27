@@ -1,365 +1,294 @@
-import { Locale, TranslationContent } from '@/types';
+import { Locale, TranslationContent } from "@/types";
 
-export const DEFAULT_LOCALE: Locale = 'pt-BR';
+export const DEFAULT_LOCALE: Locale = "pt-BR";
 
 export const SUPPORTED_LOCALES: { code: Locale; label: string }[] = [
-  { code: 'pt-BR', label: 'PT' },
-  { code: 'en', label: 'EN' },
-  { code: 'es', label: 'ES' }
+  { code: "pt-BR", label: "PT" },
+  { code: "en", label: "EN" },
 ];
-
 const skillsPt = [
-  'TypeScript',
-  'React',
-  'Node.js',
-  'Next.js',
-  'NestJS',
-  'PostgreSQL',
-  'Docker',
-  'AWS',
-  'CI/CD'
+  "Python",
+  "JavaScript",
+  "React JS",
+  "N8N",
+  "APIs REST",
+  "PHP",
+  "HTML",
+  "CSS",
+  "PostgreSQL",
+  "MySQL",
+  "SQL",
 ];
 
 const skillsEn = [
-  'TypeScript',
-  'React',
-  'Node.js',
-  'Next.js',
-  'NestJS',
-  'PostgreSQL',
-  'Docker',
-  'AWS',
-  'CI/CD'
-];
-
-const skillsEs = [
-  'TypeScript',
-  'React',
-  'Node.js',
-  'Next.js',
-  'NestJS',
-  'PostgreSQL',
-  'Docker',
-  'AWS',
-  'CI/CD'
+  "Python",
+  "JavaScript",
+  "React JS",
+  "N8N",
+  "REST APIs",
+  "PHP",
+  "HTML",
+  "CSS",
+  "PostgreSQL",
+  "MySQL",
+  "SQL",
 ];
 
 export const TRANSLATIONS: Record<Locale, TranslationContent> = {
-  'pt-BR': {
+  "pt-BR": {
     sections: {
-      about: 'Sobre',
-      projects: 'Projetos em Destaque',
-      experience: 'Experiencia Profissional',
-      stack: 'Stack Tecnica',
-      education: 'Formacao',
-      languages: 'Idiomas'
+      about: "Sobre",
+      projects: "Projetos em Destaque",
+      experience: "Experiencia Profissional",
+      stack: "Stack Tecnica",
+      education: "Formacao",
+      languages: "Idiomas",
     },
     hero: {
-      name: 'Seu Nome',
-      role: 'Seu Cargo Principal',
-      nationality: 'Sua Nacionalidade',
-      location: 'Sua Cidade, Pais',
-      phone: '+55 (00) 00000-0000',
-      email: 'voce@seudominio.com',
+      name: "Larissa Melo",
+      role: "Estagiária de IA e Automação",
+      nationality: "Brasileira ",
+      location: "Pará de Minas, Brasil",
+      phone: "+55 (37) 99818-6390",
+      email: "larissamelolarissa@gmail.com",
       about: [
-        'Escreva aqui um resumo curto sobre quem voce e e qual problema voce resolve.',
-        'No segundo paragrafo, explique sua especialidade tecnica e sua forma de trabalho.',
-        'No terceiro, destaque impacto de negocio, lideranca tecnica e resultados concretos.'
-      ]
+        "Sou graduada em Gestão de TI e estudante de Engenharia de Software, com experiência no setor financeiro e atuação em IA e automação. Resolvo problemas transformando processos manuais e complexos em soluções eficientes e orientadas a dados.",
+        "Tenho como foco o desenvolvimento de automações e aplicações com IA, utilizando Python, JavaScript, SQL, APIs REST e ferramentas como N8N. Trabalho com agentes autônomos e integrações, sempre priorizando soluções escaláveis e bem estruturadas.",
+        "Gero impacto ao aumentar a eficiência operacional, reduzir custos e otimizar fluxos. Atuo com proatividade e visão de negócio, contribuindo para resultados concretos e evolução técnica contínua.",
+      ],
     },
     actions: {
-      visitProject: 'Visitar projeto',
-      languageLabel: 'Idioma'
+      visitProject: "Visitar projeto",
+      languageLabel: "Idioma",
     },
     projects: [
       {
-        id: 'project-one',
-        title: 'Projeto 01',
-        url: 'https://seu-projeto.com',
-        tagline: 'Tagline curta com proposta de valor.',
-        description: 'Descreva o projeto, o contexto, as tecnologias e o resultado principal em uma frase clara.',
+        id: "project-one",
+        title: "Portfolio simples",
+        url: "https://sarahfsantos.netlify.app/",
+        tagline: "Apresentação clara e objetiva de projetos e habilidades.",
+        description:
+          "Desenvolvimento de um portfólio pessoal para apresentar projetos, habilidades e informações profissionais de forma simples, responsiva e acessível.",
         bullets: [
-          'Stack principal e arquitetura adotada.',
-          'Desafio tecnico mais relevante e como foi resolvido.',
-          'Resultado mensuravel obtido com o projeto.'
-        ]
+          "Construído com HTML, CSS e JavaScript, com foco em design responsivo e boa experiência do usuário.",
+          "Desafio em estruturar um layout limpo e adaptável para diferentes dispositivos, resolvido com CSS flexbox e media queries.",
+          "Resultado: presença online profissional e centralizada para compartilhamento de projetos e networking.",
+        ],
       },
       {
-        id: 'project-two',
-        title: 'Projeto 02',
-        url: 'https://seu-projeto.com',
-        tagline: 'Produto digital com foco em escalabilidade.',
-        description: 'Use este espaco para mostrar dominio tecnico e pensamento de produto.',
+        id: "project-two",
+        title: "Portfólio com área administrativa",
+        url: "https://jadepereira.com.br/",
+        tagline: "Portfólio dinâmico com gestão de conteúdo.",
+        description:
+          "Desenvolvimento de um portfólio com área administrativa para gerenciamento de projetos, experiências e informações do currículo em tempo real.",
         bullets: [
-          'Automacao de fluxo critico do negocio.',
-          'Melhoria de performance e observabilidade.',
-          'Evolucao de experiencia de usuario orientada por dados.'
-        ]
+          "Construído com PHP puro, HTML, CSS e banco de dados, com funcionalidades completas de CRUD.",
+          "Desafio em criar uma área admin funcional e segura, resolvido com validações, organização de código e controle de acesso.",
+          "Deploy com configuração de domínio e acesso via SSH, permitindo atualizações rápidas e centralizadas do conteúdo.",
+        ],
       },
       {
-        id: 'project-three',
-        title: 'Projeto 03',
-        url: 'https://seu-projeto.com',
-        tagline: 'Ferramenta interna para acelerar operacoes.',
-        description: 'Mostre como voce entrega valor de forma pragmatica e sustentavel.',
+        id: "project-three",
+        title: "Plataforma de Músicas (React JS)",
+        url: "https://github.com/larissml/Projeto-UIMobileFirst",
+        tagline: "Interface moderna de player com foco em responsividade.",
+        description:
+          "Desenvolvimento da interface de uma plataforma de músicas em React JS, com layout responsivo, organização em grid próprio e foco na experiência visual do usuário.",
         bullets: [
-          'Padronizacao de processos e reducao de retrabalho.',
-          'Integracao com APIs e servicos externos.',
-          'Documentacao e governanca tecnica.'
-        ]
-      }
+          "Construído com React JS, CSS3, Flexbox e sistema de grid desenvolvido do zero (sem uso de grid de bibliotecas).",
+          "Desafio em criar um layout totalmente responsivo e um grid próprio, resolvido com abordagem mobile-first, media queries e estrutura personalizada de rows e cols.",
+          "Resultado: interface organizada, adaptável a múltiplos dispositivos e aplicação prática de conceitos avançados de front-end.",
+        ],
+      },
     ],
     experiences: [
       {
-        company: 'Empresa Atual',
-        location: 'Remoto / Cidade, Pais',
-        role: 'Cargo Atual',
-        period: '01/2024 - Presente',
+        company: "Zappts",
+        location: "Remoto",
+        role: "Estagiária em Inteligência Artificial & Agentes Autônomos",
+        period: "11/2025 - Presente",
         bullets: [
-          'Liderou entregas de alto impacto em produto e engenharia.',
-          'Melhorou confiabilidade com testes, observabilidade e padroes.',
-          'Apoiou decisoes de arquitetura com foco em escala e manutencao.'
-        ]
+          "Automação de processos utilizando N8N, com foco em eficiência operacional e redução de tarefas manuais.",
+          "Integração de APIs REST e serviços da Google Cloud Platform com uso de JavaScript e Python.",
+          "Desenvolvimento de agentes de IA e soluções com RAG para automação, atendimento e suporte à decisão.",
+        ],
       },
       {
-        company: 'Empresa Anterior',
-        location: 'Cidade, Pais',
-        role: 'Cargo Anterior',
-        period: '01/2022 - 12/2023',
+        company: "Sicoob Credirural",
+        location: "Presencial",
+        role: "Assistente Administrativo",
+        period: "09/2021 - 10/2025",
         bullets: [
-          'Construiu funcionalidades estrategicas em colaboracao com produto.',
-          'Reduziu custos operacionais com automacoes tecnicas.',
-          'Mentorou pessoas do time em boas praticas de desenvolvimento.'
-        ]
-      }
+          "Gestão de rotinas de compensação e contas correntes no setor administrativo.",
+          "Suporte técnico e operacional aos sistemas utilizados nas operações bancárias.",
+          "Controle e organização de contas correntes, garantindo precisão e consistência das informações.",
+          "Otimização de processos administrativos e melhoria de fluxos internos de trabalho.",
+          "Garantia de conformidade das operações com normas e procedimentos internos.",
+          "Apoio a diferentes setores na resolução de demandas operacionais e rotinas diárias.",
+        ],
+      },
+      {
+        company: "Sicoob Credirural",
+        location: "Presencial",
+        role: "Assistente de TI",
+        period: "09/2021 - 09/2022",
+        bullets: [
+          "Suporte técnico aos colaboradores, auxiliando na resolução de dúvidas e problemas em sistemas internos da rede Sicoob.",
+          "Atuação em sistemas bancários como cobrança, compensação e demais serviços operacionais críticos.",
+          "Participação em iniciativas de Segurança da Informação, contribuindo com boas práticas e melhorias de proteção de dados.",
+          "Apoio na melhoria de procedimentos tecnológicos e na estabilidade dos sistemas utilizados na operação.",
+        ],
+      },
     ],
     skills: skillsPt,
     education: {
-      institution: 'Universidade ou Instituicao',
-      degree: 'Curso / Formacao',
-      date: 'MM/AAAA',
+      institution: ["Instituto INFNET", "FAPAM"],
+      degree: [
+        "Engenharia de Software / Bacharelado",
+        "Gestão de TI / Tecnólogo",
+      ],
+      date: ["12/2028", "07/2025"],
       languages: [
-        { name: 'Portugues', level: 'Nativo' },
-        { name: 'Ingles', level: 'Avancado' }
-      ]
+        { name: "Portugues", level: "Nativo" },
+        { name: "Ingles", level: "Avancado" },
+      ],
     },
     footer: {
-      copyright: '© 2026 Seu Nome',
-      role: 'Seu Cargo'
-    }
+      copyright: "© 2026 Larissa Melo",
+      role: "Intern",
+    },
   },
+
   en: {
     sections: {
-      about: 'About',
-      projects: 'Featured Projects',
-      experience: 'Professional Experience',
-      stack: 'Technical Stack',
-      education: 'Education',
-      languages: 'Languages'
+      about: "About",
+      projects: "Featured Projects",
+      experience: "Professional Experience",
+      stack: "Technical Stack",
+      education: "Education",
+      languages: "Languages",
     },
     hero: {
-      name: 'Your Name',
-      role: 'Your Primary Role',
-      nationality: 'Your Nationality',
-      location: 'Your City, Country',
-      phone: '+00 000 000 0000',
-      email: 'you@yourdomain.com',
+      name: "Larissa Melo",
+      role: "AI & Automation Intern",
+      nationality: "Brazilian",
+      location: "Pará de Minas, Brazil",
+      phone: "+55 (37) 99818-6390",
+      email: "larissamelolarissa@gmail.com",
       about: [
-        'Write a short summary about who you are and what problem you solve.',
-        'In the second paragraph, explain your technical specialty and working style.',
-        'In the third paragraph, highlight business impact, leadership, and outcomes.'
-      ]
+        "I hold a degree in IT Management and am currently studying Software Engineering, with experience in the financial sector and work in AI and automation. I solve problems by transforming manual and complex processes into efficient, data-driven solutions.",
+        "My focus is on developing automation and AI applications using Python, JavaScript, SQL, REST APIs, and tools such as N8N. I work with autonomous agents and integrations, always prioritizing scalable and well-structured solutions.",
+        "I generate impact by improving operational efficiency, reducing costs, and optimizing workflows. I work proactively with a business-oriented mindset, contributing to concrete results and continuous technical growth.",
+      ],
     },
     actions: {
-      visitProject: 'Visit project',
-      languageLabel: 'Language'
+      visitProject: "Visit project",
+      languageLabel: "Language",
     },
     projects: [
       {
-        id: 'project-one',
-        title: 'Project 01',
-        url: 'https://your-project.com',
-        tagline: 'A short value proposition tagline.',
-        description: 'Describe the project, context, technology choices, and core outcome in one clear sentence.',
+        id: "project-one",
+        title: "Simple Portfolio",
+        url: "https://sarahfsantos.netlify.app/",
+        tagline: "Clear and objective presentation of projects and skills.",
+        description:
+          "Development of a personal portfolio to present projects, skills, and professional information in a simple, responsive, and accessible way.",
         bullets: [
-          'Main stack and architecture decisions.',
-          'Most relevant technical challenge and solution.',
-          'Measured outcome delivered by the project.'
-        ]
+          "Built with HTML, CSS, and JavaScript, focusing on responsive design and good user experience.",
+          "Challenge in structuring a clean and adaptable layout for different devices, solved with flexbox and media queries.",
+          "Result: professional online presence centralized for sharing projects and networking.",
+        ],
       },
       {
-        id: 'project-two',
-        title: 'Project 02',
-        url: 'https://your-project.com',
-        tagline: 'Digital product focused on scalability.',
-        description: 'Use this space to demonstrate technical depth and product thinking.',
+        id: "project-two",
+        title: "Portfolio with Admin Area",
+        url: "https://jadepereira.com.br/",
+        tagline: "Dynamic portfolio with content management.",
+        description:
+          "Development of a portfolio with an admin area to manage projects, experiences, and resume information in real time.",
         bullets: [
-          'Automation for a critical business workflow.',
-          'Performance and observability improvements.',
-          'Data-informed user experience enhancements.'
-        ]
+          "Built with pure PHP, HTML, CSS, and database integration with full CRUD functionality.",
+          "Challenge in creating a functional and secure admin area, solved with validation, code organization, and access control.",
+          "Deployment with domain configuration and SSH access, enabling fast and centralized content updates.",
+        ],
       },
       {
-        id: 'project-three',
-        title: 'Project 03',
-        url: 'https://your-project.com',
-        tagline: 'Internal tool to accelerate operations.',
-        description: 'Show how you deliver practical and sustainable value.',
+        id: "project-three",
+        title: "Music Platform (React JS)",
+        url: "https://github.com/larissml/Projeto-UIMobileFirst",
+        tagline: "Modern music player interface focused on responsiveness.",
+        description:
+          "Development of a music platform interface in React JS with responsive layout, custom grid system, and focus on user experience.",
         bullets: [
-          'Process standardization and reduced rework.',
-          'Integrations with external APIs and services.',
-          'Technical governance and documentation quality.'
-        ]
-      }
+          "Built with React JS, CSS3, Flexbox, and a custom grid system (without library grids)",
+          "Challenge in creating a fully responsive layout and custom grid, solved with mobile-first approach, media queries, and custom row/column structure.",
+          "Result: organized interface, adaptable to multiple devices, applying advanced front-end concepts.",
+        ],
+      },
     ],
     experiences: [
       {
-        company: 'Current Company',
-        location: 'Remote / City, Country',
-        role: 'Current Role',
-        period: '01/2024 - Present',
+        company: "Zappts",
+        location: "Remote",
+        role: "AI & Autonomous Agents Intern",
+        period: "11/2025 - Present",
         bullets: [
-          'Led high-impact deliveries across product and engineering.',
-          'Improved reliability through testing, observability, and standards.',
-          'Supported architectural decisions focused on scale and maintainability.'
-        ]
+          "Process automation using N8N, focusing on operational efficiency and reduced manual tasks.",
+          "Integration of REST APIs and Google Cloud Platform services using JavaScript and Python.",
+          "Development of AI agents and RAG-based solutions for automation, support, and decision-making.",
+        ],
       },
       {
-        company: 'Previous Company',
-        location: 'City, Country',
-        role: 'Previous Role',
-        period: '01/2022 - 12/2023',
+        company: "Sicoob Credirural",
+        location: "On-site",
+        role: "Administrative Assistant",
+        period: "09/2021 - 10/2025",
         bullets: [
-          'Built strategic features in close collaboration with product teams.',
-          'Reduced operational cost through technical automation.',
-          'Mentored teammates on engineering best practices.'
-        ]
-      }
+          "Managed compensation and checking account routines in the administrative department.",
+          "Technical and operational support for banking systems used in daily operations.",
+          "Controlled and organized checking accounts, ensuring accuracy and consistency of information.",
+          "Optimized administrative processes and improved internal workflows.",
+          "Ensured compliance with internal policies and procedures.",
+          "Supported multiple teams in resolving operational demands.",
+        ],
+      },
+      {
+        company: "Sicoob Credirural",
+        location: "On-site",
+        role: "IT Assistant",
+        period: "09/2021 - 09/2022",
+        bullets: [
+          "Provided technical support to employees, solving issues in internal Sicoob systems.",
+          "Worked with banking systems such as billing, compensation, and other critical operations.",
+          "Participated in Information Security initiatives, contributing to data protection improvements.",
+          "Supported improvements in technological procedures and system stability.",
+        ],
+      },
     ],
     skills: skillsEn,
     education: {
-      institution: 'University or Institution',
-      degree: 'Degree / Program',
-      date: 'MM/YYYY',
+      institution: ["INFNET Institute", "FAPAM"],
+      degree: [
+        "Software Engineering / Bachelor's Degree",
+        "IT Management / Associate Degree",
+      ],
+      date: ["12/2028", "07/2025"],
       languages: [
-        { name: 'English', level: 'Fluent' },
-        { name: 'Spanish', level: 'Intermediate' }
-      ]
+        { name: "Portuguese", level: "Native" },
+        { name: "English", level: "Advanced" },
+      ],
     },
     footer: {
-      copyright: '© 2026 Your Name',
-      role: 'Your Role'
-    }
+      copyright: "© 2026 Larissa Melo",
+      role: "AI Intern",
+    },
   },
-  es: {
-    sections: {
-      about: 'Sobre',
-      projects: 'Proyectos Destacados',
-      experience: 'Experiencia Profesional',
-      stack: 'Stack Tecnico',
-      education: 'Formacion',
-      languages: 'Idiomas'
-    },
-    hero: {
-      name: 'Tu Nombre',
-      role: 'Tu Rol Principal',
-      nationality: 'Tu Nacionalidad',
-      location: 'Tu Ciudad, Pais',
-      phone: '+00 000 000 0000',
-      email: 'tu@tudominio.com',
-      about: [
-        'Escribe un resumen corto sobre quien eres y que problema resuelves.',
-        'En el segundo parrafo, explica tu especialidad tecnica y forma de trabajo.',
-        'En el tercero, destaca impacto de negocio, liderazgo tecnico y resultados.'
-      ]
-    },
-    actions: {
-      visitProject: 'Visitar proyecto',
-      languageLabel: 'Idioma'
-    },
-    projects: [
-      {
-        id: 'project-one',
-        title: 'Proyecto 01',
-        url: 'https://tu-proyecto.com',
-        tagline: 'Una propuesta de valor clara y corta.',
-        description: 'Describe el proyecto, el contexto, la tecnologia y el resultado clave en una frase.',
-        bullets: [
-          'Stack principal y decisiones de arquitectura.',
-          'Desafio tecnico mas importante y solucion.',
-          'Resultado medible entregado por el proyecto.'
-        ]
-      },
-      {
-        id: 'project-two',
-        title: 'Proyecto 02',
-        url: 'https://tu-proyecto.com',
-        tagline: 'Producto digital con foco en escalabilidad.',
-        description: 'Usa este espacio para mostrar profundidad tecnica y vision de producto.',
-        bullets: [
-          'Automatizacion de flujo critico del negocio.',
-          'Mejoras de performance y observabilidad.',
-          'Evolucion de experiencia de usuario guiada por datos.'
-        ]
-      },
-      {
-        id: 'project-three',
-        title: 'Proyecto 03',
-        url: 'https://tu-proyecto.com',
-        tagline: 'Herramienta interna para acelerar operaciones.',
-        description: 'Muestra como entregas valor de forma practica y sostenible.',
-        bullets: [
-          'Estandarizacion de procesos y reduccion de retrabajo.',
-          'Integraciones con APIs y servicios externos.',
-          'Gobernanza tecnica y documentacion de calidad.'
-        ]
-      }
-    ],
-    experiences: [
-      {
-        company: 'Empresa Actual',
-        location: 'Remoto / Ciudad, Pais',
-        role: 'Rol Actual',
-        period: '01/2024 - Presente',
-        bullets: [
-          'Lidero entregas de alto impacto entre producto e ingenieria.',
-          'Mejoro confiabilidad con pruebas, observabilidad y estandares.',
-          'Apoyo decisiones de arquitectura con foco en escala y mantenimiento.'
-        ]
-      },
-      {
-        company: 'Empresa Anterior',
-        location: 'Ciudad, Pais',
-        role: 'Rol Anterior',
-        period: '01/2022 - 12/2023',
-        bullets: [
-          'Construyo funcionalidades estrategicas junto a producto.',
-          'Reduzco costos operativos mediante automatizaciones.',
-          'Mentoreo al equipo en buenas practicas de desarrollo.'
-        ]
-      }
-    ],
-    skills: skillsEs,
-    education: {
-      institution: 'Universidad o Institucion',
-      degree: 'Carrera / Programa',
-      date: 'MM/AAAA',
-      languages: [
-        { name: 'Espanol', level: 'Nativo' },
-        { name: 'Ingles', level: 'Avanzado' }
-      ]
-    },
-    footer: {
-      copyright: '© 2026 Tu Nombre',
-      role: 'Tu Rol'
-    }
-  }
 };
 
 export const normalizeLocale = (value?: string | null): Locale => {
-  const lang = (value ?? '').toLowerCase();
-  if (lang.startsWith('pt')) return 'pt-BR';
-  if (lang.startsWith('es')) return 'es';
-  if (lang.startsWith('en')) return 'en';
+  const lang = (value ?? "").toLowerCase();
+  if (lang.startsWith("pt")) return "pt-BR";
+  if (lang.startsWith("en")) return "en";
   return DEFAULT_LOCALE;
 };

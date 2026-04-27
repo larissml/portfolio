@@ -1,4 +1,3 @@
-
 export interface Project {
   id: string;
   title: string;
@@ -17,12 +16,13 @@ export interface WorkExperience {
 }
 
 export interface Education {
-  institution: string;
-  degree: string;
-  date: string;
+  institution: string[];
+  degree: string[];
+  date: string[];
 }
+export type EducationList = Education[];
 
-export type Locale = 'pt-BR' | 'en' | 'es';
+export type Locale = "pt-BR" | "en";
 
 export interface LanguageProficiency {
   name: string;
